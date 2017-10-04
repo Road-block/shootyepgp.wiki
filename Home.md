@@ -1,3 +1,8 @@
-## Welcome to the shootyepgp wiki!
+This wiki provides documentation for the Effort Points / Gear Points (EPGP) Loot System and the shootyepgp companion addon.
 
-This will have basic explanation of the EPGP system and addon instructions. ![under construction](http://www.clipartkid.com/images/710/construction-worker-16-clipart-cliparts-of-construction-worker-16-JKzYWL-clipart.png)
+## Quick Navigation
+| Principles | Members | Admins | 
+|--------|--------|--------|
+|![basics](Media/EPGP.png)|![members](Media/Newbie.png)|![admins](Media/Veteran.png)|
+|[[EPGP Principles|Basics-Home]]|[[Member Usage|Members]]|[[Admin Usage|Admins]]|
+|Explanation of EPGP|How to use as member|How to use as admin|
