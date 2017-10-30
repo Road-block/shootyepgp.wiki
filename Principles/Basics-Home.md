@@ -20,7 +20,7 @@ baseGP ensures that the divisor is never 0 and that new members or long inactive
 **A.** Periodically the EPGP admin will apply decay to everyone's EP and GP values, reducing them by a set percentage.  
 Since both values are reduced by the same fraction the PR remains the same but the next EP or GP added will have a larger effect.  
 The reason to have decay is so that old activity and gear received are not worth as much as new ones.  
-In other words it promotes activity and allows a player that has gotten some high value items to catch up again over time.
+In other words it promotes good attendance and allows a player that has gotten some high value items to catch up again over time.
 
 ### Q. What are the effects of a high / low Decay?
 **A.** A low Decay makes it harder for new members joining the team to catch up to veterans.  
