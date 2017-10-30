@@ -1,4 +1,4 @@
-## [Home](Home) > Unit Methods
+## [Home](Home) > Admins
 
 shootyepgp has different capabilities for the Guild Leader, Officers/Loot admins and members.
 

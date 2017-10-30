@@ -1,4 +1,4 @@
-## [Home](Home) > Unit Methods
+## [Home](Home) > Members
 
 shootyepgp helps inform members of their loot priority as well facilitates showing interest on items in raids.
 
