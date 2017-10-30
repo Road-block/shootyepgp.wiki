@@ -1,26 +1,26 @@
 ## [Home](Home) > Frequently Asked Questions
 
 ### Q. What is EP?
-**A.** Effort Points (EP) is given for participating in raids. The EP number shows that player's activity.
+**A.** Effort Points (EP) are given for participating in raids. The EP number shows that player's activity.
 Higher EP = more active player. Seniority - how long a player has been in the EPGP system - also plays a part.
 EP can never go negative.
 
 ### Q. What is GP?
-**A.** Gear Points (GP) is given for receiving loot in raids. The GP number shows the amount of loot that player has received.  
+**A.** Gear Points (GP) are given for receiving loot in raids. The GP number shows the amount of loot that player has received.  
 Higher GP = player has gotten more loot.  
 GP can never go below baseGP.
 
 ### Q. What is PR or EPGP?
 **A.** Priority Rating (PR) is the quotient or ratio found by dividing EP with GP `PR = EP/GP`.  
 This is the number that defines the player's order in line of receiving loot versus other players. Higher PR wins over lower PR.  
-Effort Points as the divident(numerator) and Gear Points as the divisor (denominator) means: Players that are more active (higher EP) and have gotten less loot (lower GP) have higher priority.  
+Effort Points as the divident (numerator) and Gear Points as the divisor (denominator) means: Players that are more active (higher EP) and have gotten less loot (lower GP) have higher priority.  
 baseGP ensures that the divisor is never 0 and that new members or long inactive members don't get a very high priority.
 
 ### Q. What is Decay? 
 **A.** Periodically the EPGP admin will apply decay to everyone's EP and GP values, reducing them by a set percentage.  
-Since both values are reduced by the same fraction the PR remains the same but the next EP or GP added will have a large effect.  
+Since both values are reduced by the same fraction the PR remains the same but the next EP or GP added will have a larger effect.  
 The reason to have decay is so that old activity and gear received are not worth as much as new ones.  
-In other words it promotes activity and allows a player that has gotten some high value items to gradually catch up again.
+In other words it promotes activity and allows a player that has gotten some high value items to catch up again over time.
 
 ### Q. What are the effects of a high / low Decay?
 **A.** A low Decay makes it harder for new members joining the team to catch up to veterans.  
@@ -49,6 +49,10 @@ At 4667 points any EP earned in the week will be lost to decay at the end of it.
 ### Q. What is tier pricing?(raid tiers, not class sets) 
 **A.** Guild can opt to adjust both EP awarded and GP of items in previous raids when progressing into a higher tier.  
 This is to ensure that players are not discouraged from bidding on lower instance items for fear of losing out on higher tier priority and on the flip side that players will not try to "farm EP" in easier lower tier instances to use it for winning gear on harder higher tier instances. It keeps the relative value of efforts and rewards in check.
+
+### Q. Are there items out of EPGP?
+**A.** This is a matter of guild policy.  
+Raid craftable materials and patterns, Class Quest Items, or specific guild-wide effort items might be exempt from EPGP and decided by Loot Council or Class Leaders. (eg. drops related to Thunderfury, Sulfuras, Rhok'delar, Benediction, Head, Heart etc)
 
 | Legend | Applies To|
 |--------|--------|
