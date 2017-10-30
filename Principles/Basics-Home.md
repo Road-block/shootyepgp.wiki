@@ -14,7 +14,7 @@ Total GP can never go below baseGP.
 **A.** Priority Rating (PR) is the quotient or ratio found by dividing EP with GP `PR = EP/GP`.  
 This is the number that defines the player's order in line of receiving loot versus other players. Higher PR wins over lower PR.  
 Effort Points as the divident (numerator) and Gear Points as the divisor (denominator) means: Players that are more active (higher EP) and have gotten less loot (lower GP) have higher priority.  
-baseGP ensures that the divisor is never 0 and that new members or long inactive members don't get a very high priority.
+baseGP ensures that the divisor is never 0 and that new members or long inactive members don't get a very high priority upon joining.
 
 ### Q. What is Decay? 
 **A.** Periodically the EPGP admin will apply decay to everyone's EP and GP values, reducing them by a set percentage.  
@@ -37,7 +37,7 @@ This is tuned to fit the guild's goals for minimum attendance.
 Generally speaking a high GP value on highly desirable, low dropchance and high value items discourages "casual bidding". Only classes/specs that really need it will bid on it, everyone else will "think twice".
 A good pricelist helps the system work automatically without officers having to step in often to veto bad decisions.
 
-### Q. What is Off-spec GP?.
+### Q. What is Off-spec GP?
 **A.** Items bid on during an off-spec / greed call by the masterlooter will cost a percentage of their full price when won.  
 This can be any fraction or even 0 (free). It depends on how much the guild wants to encourage offspec gearing. 
 
