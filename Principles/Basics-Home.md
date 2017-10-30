@@ -29,10 +29,11 @@ This is tuned to fit the guild's goals for minimum attendance.
 
 ### Q. Why is "Uber sword of L33t" so expensive (high GP)? Why is "Meh belt of Holy Resistance" so cheap (low GP)?
 **A.** The relative value of items is derived by several factors.  
-  1. Item stat budget (a combination of the item's quality, level and slot)
-  2. Item desirability. How good it is for x or y class and spec. How does it compare to other items in that slot across tiers.
-  3. Item scarcity and source. What's the % drop. Does it drop from a difficult boss or trash?.
-  4. Guild policy. Does the guild want to encourage for example resistance gear acquisition? Lower price on resistance gear.  
+1.   Item stat budget (a combination of the item's quality, level and slot)
+1.   Item desirability. How good it is for x or y class and spec. How does it compare to other items in that slot across tiers.
+1.   Item scarcity and source. What's the % drop. Does it drop from a difficult boss or trash?.
+1.   Guild policy. Does the guild want to encourage for example resistance gear acquisition? Lower price on resistance gear.
+
 Generally speaking a high GP value on highly desirable, low dropchance and high value items discourages "casual bidding". Only classes/specs that really need it will bid on it, everyone else will "think twice".
 A good pricelist helps the system work automatically without officers having to step in often to veto bad decisions.
 
