@@ -4,4 +4,4 @@
 
 #### [EPGP Example Policy](Basics-Policy)
 
-* [[shootyepgp|Addon-Home]] 
+#### [[shootyepgp|Addon-Home]] 
