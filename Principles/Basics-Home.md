@@ -1,56 +1,47 @@
-## [Home](Home) > Principles
+## [Home](Home) > Frequently Asked Questions
 
-Good Determination of Gear Point Price
-1. Slot / Stat Budget (chest > bracer)
-2. Scarcity (very low drop % > higher price)
-3. Desirability (more class/spec want it > higher price)
-4. Longevity (not easily replaced > higher price)
+Q. What is EP?
+A. Effort Points (EP) is given for participating in raids. The EP number shows that player's activity.
+Higher EP = more active player. Seniority - how long a player has been in the EPGP system - also plays a part.
+EP can never go negative.
 
-How to determine "good" GP vs EP vs Decay.
-1. How long would it take a player getting a high value item to get back their previous PR?
-2. How long should it take? (measured in raids without loot)
+Q. What is GP?
+A. Gear Points (GP) is given for receiving loot in raids. The GP number shows the amount of loot that player has received.
+Higher GP = player has gotten more loot.
+GP can never go below baseGP.
 
-How to match raid nights to EP awarded.
-1. Progress raid zone gets highest EP available (100 ontime, 100 mid, 100 finish, [optional 100 progression bonus for wipe nights])
-2. Previous/farm tier gets half EP (50 ontime, 50 mid, 50 finish)
-3. Partial, Single boss, short raid (eg. Onyxia) gets no mid EP (100 ontime, 100 finish)
+Q. What is PR or EPGP?
+A. Priority Rating (PR) is the quotient or ratio found by dividing EP with GP. This is the number that defines the player's order in line of receiving loot versus other players. Higher PR wins over lower PR. With Effort Points as the divident(numerator) and Gear Points as the divisor (denominator) in plain words; players that are more active (higher EP) and have gotten less loot (lower GP) have priority. baseGP ensures that the divisor is never 0 and that new members or long inactive members don't get a very high priority.
 
-When does the EP or GP value "cap"?
-When the amount of earned EP possible to earn in a decay cycle equals the decay percentage (eg. decay is 15% weekly and you can earn at maximum 500 EP in a week. EP will cap out at 500*100/15 = around 3300 EP)
+Q. What is Decay? 
+A. Periodically the EPGP admin will apply decay to everyone's EP and GP values, reducing them by a set percentage.
+Since both values are reduced by the same fraction the PR remains the same but the next EP or GP added will have a large effect.
+The reason to have decay is so that old activity and gear received are not worth as much as new ones.
+In other words it promotes activity and allows a player that has gotten some high value items to gradually catch up again.
 
-1. Keep the Effort Points (EP for the rest of this post) award on an on-time, mid-point, raid finish system.
-This rewards attendance, not afking, not leaving early.
-1a. Have the officer core / RL decide if some nights will get a progression bonus.
-This is used to incentivize attendance on progression bosses where more wiping than usual might be happening and prevent people only showing up for easy/farmed content.
-1b. Have the officer core / RL decide if there can be penalties for some behaviors (disrupting RL instructions, unannounced afk, whatever)
-100 points on-time, 100 points mid-raid, 100 points end, +100 points progression bonus, -50 points penalty if needed.
-2. Institute a "Reserves" List, where people that are
-[a] signed up
-[b] on-time for the raid
-[c] meet minimum gear requirements
-can be put if they are benched due to not enough spots for their role.
-Award them half-points EP during the mid-point break if they are online and not afk (can be on alt, but they will need to be in a /magnireserves custom channel or discord channel and respond to an afk-check)
-Fill from that list with prio if someone has to unexpectedly leave etc.
+Q. What are the effects of a high / low Decay?
+A. A low Decay makes it harder for new members joining the team to catch up to veterans. A high Decay = past efforts lose their value rapidly, has the opposite effect: veterans do not have a big advantage to newcomers.
+This is tuned to fit the guild's goals for minimum attendance.
 
-3. MinEP = 300 (You have to have attended at least 1 full raid to be eligible to get into the pool for looting)
-4. Decay = 15% Weekly; right after reset. This will make decay slower by at least 50% compared to the previous system where decay was 10%/raid and 20man was in the EPGP system (3 raids meant 30% decay / week, 4 meant 40% etc)
-5. Off-spec items at 25% cost.
-6. Review Gear Point (GP for the rest of this post) prices for all raid drops.
-There will be a separate part at the bottom of this with a suggestion as well as how to handle GP Deflation.
-6a. GP Deflation = Dropping prices of items in previous tiers of content (eg. T1 when moving to T2) when that content has been moved to off-day raiding.
-Proper GP prices are one of the most important parts of EPGP. Items need to be priced according to both their strength / desirability and their rarity.
-A very powerful item that is coveted by many class/role combos and has a low dropchance should have a high price.
+Q. Why is "Uber sword of L33t" so expensive (high GP)? Why is "Meh belt of Holy Resistance" so cheap (low GP)?
+A. The relative value of items is derived by several factors.
+  1. Item stat budget (a combination of the item's quality, level and slot)
+  2. Item desirability. How good it is for x or y class and spec. How does it compare to other items in that slot across tiers.
+  3. Item scarcity and source. What's the % drop. Does it drop from a difficult boss or trash?.
+  4. Guild policy. Does the guild want to encourage for example resistance gear acquisition? Lower price on resistance gear.
+Generally speaking a high GP value on highly desirable, low dropchance and high value items discourages "casual bidding". Only classes/specs that really need it will bid on it, everyone else will "think twice".
+A good pricelist helps the system work automatically without officers having to step in often to veto bad decisions.
 
-Things you can tune to make the system better fit the goals of the guild, without changing the core of the system.
-A. Off-spec, Resistance Gear at 0 GP. If you want to encourage off-spec gearing.
-B. Remove MinEP (everyone can win items based solely on their Priority Rating regardless how many raids they have attended) or make it higher so fresh recruits can't get gear over an existing raider right away.
-C. Remove the Reserves List, to keep the system simpler.
-D. Tune Decay higher or lower. A Higher Decay >> makes it easier for new recruits to catchup / get gear vs veterans. A Lower Decay << makes it harder for new recruits to get gear over veterans. 10% to 30% weekly decay is the typical range, I'm suggesting to take the middle value and see how it goes.
+Q. What is Off-spec GP.
+A. Items bid on during an off-spec / greed call by the masterlooter will will cost a percentage of their full price when won. This can be any fraction or even 0 (free). It depends on how much the guild wants to encourage offspec gearing. 
 
-Special items that require guild-wide effort to achieve (eg. Thunderfury) can still be outside of the EPGP loot system and the guild leadership decides who has prio for those. (Same as it was till now with Xaud having prio)
+Q. Is there an EP or GP Cap?
+A. The cap in EPGP is not a fixed number but depends on the maximum amount of EP or GP that can be earned in a decay cycle versus the % decay applied at the end of the cycle.
+For example if there is a weekly decay of 15% in place which means that the new EP and GP value after decay is applied becomes `oldEP * 0.85, oldGP * 0.85` then if a player can earn a maximum of 700 EP with 100% attendance the EP will cap out at `X * 0.15 = 700 => X = 700/0.15 => X = 4667 EP` because at that point any EP earned in the week will be decayed at the end of it.
 
-reduce the EP earned in previous tiers when they move to more difficult content to dissuade people from trying to "farm points" in easy content and spend them in hard content.
-So when you move into T2, T1 raids stop earning 300 EP max and instead earn 150 EP max (50 ontime, 50 mid, 50 finish)
+Q. What is tier (as in raid tiers, not class sets) pricing?
+A. Guild can opt to adjust both EP awarded and GP of items in previous raids when progressing into a higher tier.
+This is to ensure that players are not discouraged from bidding on lower instance items for fear of losing out on higher tier priority and on the flip side that players will not try to "farm EP" in easier lower tier instances to use it for winning gear on harder higher tier instances. It keeps the relative value of efforts and rewards in check.
 
 | Legend | Applies To|
 |--------|--------|
