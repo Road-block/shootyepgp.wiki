@@ -37,8 +37,8 @@ This is tuned to fit the guild's goals for minimum attendance.
 Generally speaking a high GP value on highly desirable, low dropchance and high value items discourages "casual bidding". Only classes/specs that really need it will bid on it, everyone else will "think twice".
 A good pricelist helps the system work automatically without officers having to step in often to veto bad decisions.
 
-### Q. What is Off-spec GP.
-**A.** Items bid on during an off-spec / greed call by the masterlooter will will cost a percentage of their full price when won.  
+### Q. What is Off-spec GP?.
+**A.** Items bid on during an off-spec / greed call by the masterlooter will cost a percentage of their full price when won.  
 This can be any fraction or even 0 (free). It depends on how much the guild wants to encourage offspec gearing. 
 
 ### Q. Is there an EP or GP Cap?
