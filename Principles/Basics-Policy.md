@@ -2,7 +2,7 @@
 
 ### Exceptions
 - 20man Raids
-  - Boss Loot: Roll MainSpec (+1) > OffSpec used.
+  - Boss Loot: MasterLoot, Roll MainSpec (+1) > OffSpec.
   - Random Drops: GroupLoot, All Need.
 - 40man Craft Reagents or Rep Turnins (banked)
 - 40man Patterns 
@@ -21,22 +21,37 @@
 ### GP Price List
 [GoogleDocs](https://docs.google.com/spreadsheets/d/1vQrlJU3yzPKZbL-h-6xuu4ixD_hgwgPowR3unnYTULQ/edit?usp=sharing)
 
+### Decay
+15% applied after the last official 40man raid of the week (or before weekly reset).
+
+### Off-spec Discount
+Item price is 25% (1/4) the full price.
+
 ### EP Awards
 #### Full time raid
- - 100 EP for on-time
- - 100 EP for not missing readycheck at half-time break
- - 100 EP for staying till end
+ - 100 EP for **on-time**
+ - 100 EP for not missing readycheck at **half-time** break
+ - 100 EP for staying till **end**
 #### Single Boss or short time raids
 For example: Onyxia, Azuregos, Kazzak, Dragons of Nightmare.
 No half-time EP is awarded.
- - 100 EP start
- - 100 EP on kill 
+ - 100 EP **on-time**
+ - 100 EP on **kill** 
 #### Progression bonus (Optional)
- - 100 EP extra at the end
+ - 100 EP **extra** at the end
 #### Standby List (Optional)
- - 100 EP after afk check for standby at half-time.
+ - 100 EP after afk check for **standby** at half-time.
 #### Penalty (Optional)
  - -50 EP
+
+### 40man raids with PuGs
+ - EP Awards as normal for guild members.
+ - Loot priority with /roll MainSpec (+1) > OffSpec 
+ - If winner is a guild member, GP added according to mainspec/offspec.
+
+Comment  
+_There should be no "free" loot for players in the EPGP system._
+_If EP is assigned so should GP or that creates an incentive to avoid signing up and "sniping" low attendance raids._
 
 ### Raid Tier Pricing
 
@@ -59,8 +74,8 @@ Adjustment of Item GP and EP awards happens in three phases.
 
 Similarly when moving into higher raids.  
 
-Shootyepgp addon will take care of all the math automatically.  
-All that is needed is for the Loot Officer to switch the progression setting as the guild goes from one phase to the next.
+[Shootyepgp](https://github.com/Road-block/shootyepgp) addon will take care of all the math automatically.  
+All that is needed is for the Loot Officer to switch the progression setting as the guild moves over time from one phase to the next.
 
 
 | Legend | Applies To|
