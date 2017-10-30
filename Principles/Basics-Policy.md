@@ -75,7 +75,7 @@ Adjustment of Item GP and EP awards happens in three phases.
 Similarly when moving into higher raids.  
 
 [Shootyepgp](https://github.com/Road-block/shootyepgp) addon will take care of all the math automatically.  
-All that is needed is for the Loot Officer to switch the progression setting as the guild moves over time from one phase to the next.
+All that is needed is for the Loot Admin to switch the progression setting as the guild moves over time from one phase to the next.
 
 
 | Legend | Applies To|
