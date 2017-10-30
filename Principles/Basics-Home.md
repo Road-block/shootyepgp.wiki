@@ -3,12 +3,12 @@
 ### Q. What is EP?
 **A.** Effort Points (EP) are given for participating in raids. The EP number shows that player's activity.
 Higher EP = more active player. Seniority - how long a player has been in the EPGP system - also plays a part.
-EP can never go negative.
+Total EP can never go negative.
 
 ### Q. What is GP?
 **A.** Gear Points (GP) are given for receiving loot in raids. The GP number shows the amount of loot that player has received.  
 Higher GP = player has gotten more loot.  
-GP can never go below baseGP.
+Total GP can never go below baseGP.
 
 ### Q. What is PR or EPGP?
 **A.** Priority Rating (PR) is the quotient or ratio found by dividing EP with GP `PR = EP/GP`.  
