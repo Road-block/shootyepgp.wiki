@@ -51,7 +51,7 @@ At 4667 points any EP earned in the week will be lost to decay at the end of it.
 This is to ensure that players are not discouraged from bidding on lower instance items for fear of losing out on higher tier priority and on the flip side that players will not try to "farm EP" in easier lower tier instances to use it for winning gear on harder higher tier instances. It keeps the relative value of efforts and rewards in check.
 
 ### Q. Are there items out of EPGP?
-**A.** This is a matter of guild policy.  
+**A.** This is a matter of [guild policy](Basics-Policy).  
 Raid craftable materials and patterns, Class Quest Items, or specific guild-wide effort items might be exempt from EPGP and decided by Loot Council or Class Leaders. (eg. drops related to Thunderfury, Sulfuras, Rhok'delar, Benediction, Head, Heart etc)
 
 | Legend | Applies To|
