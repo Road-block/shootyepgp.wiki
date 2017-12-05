@@ -2,7 +2,7 @@
 
 shootyepgp has different capabilities for the Guild Leader, Officers/Loot admins and members.
 
-All the [members](Members) functionality is also available to admins and guild leader.
+All the [members](Members) functionality for bidding on items, seeing GP on item tooltips etc is also available to admins and guild leader and won't be repeated here.
 
 | Legend | Applies To|
 |--------|--------|
