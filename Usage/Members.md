@@ -29,7 +29,7 @@ The player's name is highlighted with (\*), as well if they are near the EPGP ca
 
  #### Tooltip
  ![shootyepgp item tooltip](Media/AddOn/member_item_tooltip.png) shootyepgp will add information to all item tooltips that have a GP value when you mouseover them in the bags, lootframe or clicking their link in chat.  
- Tooltip will show the GearPoints (GP) for mainspec and offspec as well as the PriorityRating (PR) cost and new value should you win the item.  
+ Tooltip will show the GearPoints (GP) for mainspec and offspec as well as the PriorityRating (PR) cost and new value should the member win the item.  
 
  #### Bidding
  ![shootyepgp bid links](Media/AddOn/member_bid_links.png) When the Loot officer of the raid calls for bids on items shootyepgp will print convenient custom links in the chatframe that a member can click to send a mainspec or offspec bid to the LootMaster.  
