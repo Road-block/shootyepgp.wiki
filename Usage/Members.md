@@ -24,7 +24,8 @@ The EPGP list can be shown with
  - `/shooty show` chat command (if the minimap icon is disabled or hidden).
 
 Right-click on Standings Tablet allows selecting to show all guild members with points or just current raid as well group by class.  
-Standings can be closed by clicking the icon or running the `/shooty show` command again or simply pressing ESC.
+Standings can be closed by clicking the icon or running the `/shooty show` command again or simply pressing ESC.  
+The player's name is highlighted with (\*), as well if they are near the EPGP cap the amount of PR they would lose to Decay is shown.
 
  #### Tooltip
  ![shootyepgp item tooltip](Media/AddOn/member_item_tooltip.png) shootyepgp will add information to all item tooltips that have a GP value when you mouseover them in the bags, lootframe or clicking their link in chat.  
@@ -36,6 +37,7 @@ Standings can be closed by clicking the icon or running the `/shooty show` comma
 
  #### Information
  ![shootyepgp chat notification](Media/AddOn/member_chat_notifications.png) shootyepgp will print a notification to the chatframe when a member is awarded EP or charged GP with their new points.  
+ If the member is close to the EPGP cap and will start losing PR with decay the addon will also print the "free PR" for the week (amount of PR they can spend that they would lose to Decay anyway).  
  shootyepgp will also print a one time per session notice if a guild member logs on that has a more recent version with a link to the update.
 
 | Legend | Applies To|
