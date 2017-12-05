@@ -6,7 +6,7 @@ shootyepgp helps inform members of their loot priority as well facilitates biddi
 ![shootyepgp icon](Media/AddOn/member_icon.png)
 All the member / common settings for shootyepgp are accessible from the right-click menu on the minimap or FuBar shootyepgp icon.  
 Showing the configuration menu with a right-click is also a way to force a refresh of the standings list.  
-![shootyepgp member config](Media/Addon/member_menu.png)
+![shootyepgp member config](Media/AddOn/member_menu.png)
 
 - Set Main : Enter the name of your main character in the guild. This is used for standby list if guild chooses to enact it.
 - Enable Reserves : Checking it joins you to the guild standby channel and lets you respond to standby afk-checks.
