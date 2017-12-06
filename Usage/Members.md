@@ -2,7 +2,7 @@
 
 shootyepgp helps inform members of their loot priority as well facilitates bidding on items in raids.
 
-### Menu/Configuration
+#### Menu/Configuration
 ![shootyepgp icon](Media/AddOn/member_icon.png)
 All the member / common settings for shootyepgp are accessible from the right-click menu on the minimap or FuBar shootyepgp icon.  
 Showing the configuration menu with a right-click is also a way to force a refresh of the standings list.  
