@@ -53,6 +53,25 @@ When an item that has a GP higher than 0 is received by a raid member a popup di
       - Assign the Item's GP full price to the receiver if it was an MS bid
       - Assign the Item's Offspec discounted GP price if it was an OS bid
       - Assign no points if the receiver is taking the item for disenchant or banking.
+5. BoE raid drops assigned at a later time.  
+When a BoE item is looted by the MasterLooter they will also get the GP Actions popup for themselves.  
+Quickly hit ESC or click [Remind me Later] to hide it, this will send the item to the loot info tablet with an action of Unassigned.
+When it is time to give the item to a member.
+    - Combo-Click the BoE in the Bags to make the Bid Call.
+    - After receiving the whispers with member Bids, click the top name in Bids tablet to annouce winner.
+    - **Trade** the BoE to the winner.
+    - The MasterLooter will get the GP Actions popup again for the item traded and can assign points from the dropdown.
+
+#### Housekeeping / Cleanup
+After the raid is done, all loot is distributed and EP awarded.
+- Shift-Click the shootyepgp icon to show the Loot Info Tablet. Right-click the tablet and select [Clear] to empty it.  
+*The Loot information is not automatically removed to prevent losing information if the Masterlooter disconnects or temporarily leaves the raid, so it has to be cleared manually.*
+- Ctrl-Shift-Click the shootyepgp icon to show the Logs Tablet. Right-click the tablet and select [Clear] to empty it.
+
+#### Troubleshooting
+Sometimes on private servers the order of events during loading of the game or promoting raid members to assist / masterloot are not working as expected.  
+In these situations shootyepgp might fail to properly initialize.  
+Run the `/shooty restart` command to attempt to correct this.
 
 
 | Legend | Applies To|
