@@ -30,10 +30,11 @@ Example procedure for half-time break afk-check.
 #### MasterLooting Raids
 ![shootyepgp tablets reference](Media/AddOn/admin_tablets2.png) These tablets assist the RL / Masterlooter in distributing Loot according to the EPGP system.  
 Not all of them will be visible at the same time and some (logs, reserves, loot info) are only on demand.  
-The main tablet the masterlooter will be working with is the Bids Tablet (left-most picture).  
+The main tablet the masterlooter will be working with is the Bids Tablet (left-most picture).
 &nbsp;
+
 **The workflow described assumes that the player distributing the Raid Loot is the MasterLooter and also an EPGP Admin, i.e. has sufficient guild rank to be able to edit officer notes and assign GP to members.**  
-There are other options available with one player doing the loot distribution and another giving the points but this is by far the more streamlined.  
+*There are other options available with one player doing the loot distribution and another giving the points but this is by far the more streamlined*.  
 &nbsp;
 1. Boss is killed and MasterLooter opens the LootFrame.  
 At the item tooltip bottom will be hints for the special click combos that perform Bid Calls. ![shootyepgpg admin tooltip](Media/AddOn/admin_item_tooltip.png)  
