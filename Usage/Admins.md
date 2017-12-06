@@ -34,14 +34,14 @@ The main tablet the masterlooter will be working with is the Bids Tablet.
 
 &nbsp;
 
-**The workflow described assumes that the player distributing the Raid Loot is the MasterLooter and also an EPGP Admin, ie has sufficient guild rank to be able to edit officer notes, hence assign GP to members.**  
+**The workflow described assumes that the player distributing the Raid Loot is the MasterLooter and also an EPGP Admin, ie has sufficient guild rank to be able to edit officer notes and assign GP to members.**  
 There are other options available with one player doing the loot distribution and another giving the points but this is by far the more streamlined.  
 
 &nbsp;
 
 1. Boss is killed and MasterLooter opens the LootFrame. At the item tooltip bottom will be hints for the special click combinations that perform Bid Calls. ![shootyepgpg admin tooltip](Media/AddOn/admin_item_tooltip.png)  
 2. Alt+MiddleClick on the item in the LootFrame will post a Call for Bids in the highest available channel (raid warning if assist or lead, raid if not) At the same time both the MasterLooter and members with the addon will get special links they can click to send in their Bid for MainSpec or OffSpec. ![shootyepgp bid call](Media/AddOn/member_bid_links.png)
-3. As soon as members start sending in their Bid whispers (by clicking the links if they have the addon or manually with /w if not) the Bids Tablet will popup where the MasterLooter can see MainSpec and OffSpec interest sorted by highest PR. Clicking the Countdown link on the tablet will begin a 5->1 countdown. Clicking the name of the winner will announce the winner and their points. Refer to [Tablets Reference]() for an image of the Bids tablet.
+3. As soon as members start sending in their Bid whispers (by clicking the links if they have the addon or manually with /w if not) the Bids Tablet will popup where the MasterLooter can see MainSpec and OffSpec interest sorted by highest PR. Clicking the Countdown link on the tablet will begin a 5->1 countdown. Clicking the name of the winner will announce the winner and their points. Refer to [Tablets Reference](#masterlooting-raids) for an image of the Bids tablet.
 
 
 | Legend | Applies To|
