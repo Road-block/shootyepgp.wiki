@@ -39,13 +39,19 @@ There are other options available with one player doing the loot distribution an
 
 &nbsp;
 
-1. Boss is killed and MasterLooter opens the LootFrame. At the item tooltip bottom will be hints for the special click combinations that perform Bid Calls. ![shootyepgpg admin tooltip](Media/AddOn/admin_item_tooltip.png)  
-2. Alt+MiddleClick on the item in the LootFrame will post a Call for Bids in the highest available channel (raid warning if assist or lead, raid if not) At the same time both the MasterLooter and members with the addon will get special links they can click to send in their Bid for MainSpec or OffSpec. ![shootyepgp bid call](Media/AddOn/member_bid_links.png)
+1. Boss is killed and MasterLooter opens the LootFrame. At the item tooltip bottom will be hints for the special click combos that perform Bid Calls. ![shootyepgpg admin tooltip](Media/AddOn/admin_item_tooltip.png)  
+2. Alt+MiddleClick on the item in the LootFrame will post a Call for both mainspec and offspec Bids in the highest available channel (raid warning if assist or lead, raid if not) At the same time both the MasterLooter and members with the addon will get special links they can click to send in their Bid for MainSpec or OffSpec. ![shootyepgp bid call](Media/AddOn/member_bid_links.png)
 3. As soon as members start sending in their Bid whispers (by clicking the links if they have the addon or manually with /w if not) the Bids Tablet will popup where the MasterLooter can see MainSpec and OffSpec interest sorted by highest PR. 
     - Click the green Countdown link on the tablet to start a 5->1 countdown. 
-    - Click the name of the winner toannounce the winner and their points. 
+    - Click the name of the winner to announce the winner and their points to the raid. 
 
 Refer to [Tablets Reference](#masterlooting-raids) for an image of the Bids tablet.
+4. MasterLoot the item to the winner. When an item that has a GP higher than 0 is received by a raid member a popup dialog will show that lets the MasterLooter assign GP on the fly ![shootyepgp admin popup](Media/AddOn/admin_lootmaster_epgp_onthefly2.png)  
+    - Clicking [Remind me Later] or simply pressing ESC will quickly hide the popup and send the item to the Loot Info Tablet with an Action of "Unassigned" so points can be awarded later.
+    - Clicking [GP Actions] and selecting the appropriate action from the dropdown will
+      - Assign the Item's GP full price to the receiver if it was an MS bid
+      - Assign the Item's Offspec discounted GP price if it was an OS bid
+      - Assign no points if the receiver is taking the item for disenchant or banking.
 
 
 | Legend | Applies To|
