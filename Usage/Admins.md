@@ -71,7 +71,8 @@ After the raid is done, all loot is distributed and EP awarded.
 Sometimes on private servers the order of events during loading of the game or promoting raid members to assist / masterloot are not working as expected.  
 In these situations shootyepgp might fail to properly initialize.  
 Run the `/shooty restart` command to attempt to correct this.  
-If the GP Actions popup doesn't show, points can still be assigned manually from shootyepgp icon > Right-Click > +GPs to Member and finding the member and typing in the item awarded GP price or offspec price.
+If the GP Actions popup doesn't show, points can still be assigned manually from shootyepgp icon > Right-Click > +GPs to Member and finding the member and typing in the item awarded GP price or offspec price.  
+Similarly if the Bids tablet fails to automatically show when receiving bids, use the click combination on the shootyepgp icon to manually show it.
 
 
 | Legend | Applies To|
