@@ -2,7 +2,7 @@
 
 ### Q. What is EP?
 **A.** Effort Points (EP) are given for participating in raids. The EP number shows that player's activity.
-Higher EP = more active player. Seniority - how long a player has been in the EPGP system - also plays a part.
+Higher EP = more active player. Seniority - how long a player has been in the EPGP system - also plays a part but is controlled by decay.
 Total EP can never go negative.
 
 ### Q. What is GP?
@@ -19,13 +19,13 @@ baseGP ensures that the divisor is never 0 and that new members or long inactive
 ### Q. What is Decay? 
 **A.** Periodically the EPGP admin will apply decay to everyone's EP and GP values, reducing them by a set percentage.  
 Since both values are reduced by the same fraction the PR remains the same but the next EP or GP added will have a larger effect.  
-The reason to have decay is so that old activity and gear received are not worth as much as new ones.  
-In other words it promotes good attendance and allows a player that has gotten some high value items to catch up again over time.
+The reason for decay is so that old activity and gear received are not worth as much as new ones.  
+In other words it promotes attendance but also allows a player that has gotten some high value items to catch up again over time.
 
 ### Q. What are the effects of a high / low Decay?
 **A.** A low Decay makes it harder for new members joining the team to catch up to veterans.  
 A high Decay makes past efforts lose their value rapidly, and has the opposite effect: veterans do not have a big advantage to newcomers.  
-This is tuned to fit the guild's goals for minimum attendance.
+The effect of Decay can be mitigated by staying active and is tuned to fit the guild's goal for minimum attendance.
 
 ### Q. Why is "Uber sword of L33t" so expensive (high GP)? Why is "Meh belt of Holy Resistance" so cheap (low GP)?
 **A.** The relative value of items is derived by several factors.  
